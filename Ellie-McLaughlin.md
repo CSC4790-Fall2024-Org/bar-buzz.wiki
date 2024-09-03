@@ -1,3 +1,5 @@
+Week 1 Log: 
+
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 08/27/2024  | brainstorming  | OC  | 105  |
