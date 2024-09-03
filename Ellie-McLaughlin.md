@@ -5,4 +5,8 @@ Week 1 Log:
 | 08/27/2024  | brainstorming  | OC  | 105  |
 | 08/29/2024  | brainstorming / logistics  | OC  | 105  |
 | 08/30/2024  | idea refinement / github setup / tech stacks | IC  | 50 |
+
+Week 2 Log:
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
 | 09/03/2024  | completed project initial requirements / project requirements | OC  | 60 |
