@@ -1,0 +1,4 @@
+| 08/27/2024  | brainstorming  | OC  | 105  |
+| 08/29/2024  | brainstorming / logistics  | OC  | 105  |
+| 08/30/2024  | idea refinement / github setup / tech stacks | IC  | 50 |
+| 09/03/2024  | completed project initial requirements / project requirements | OC  | 60 |
