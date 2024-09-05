@@ -10,3 +10,5 @@ Week 2 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 09/03/2024  | completed project initial requirements / project requirements | OC  | 60 |
+| 09/04/2024  | project requirements / soundboarding with partner group | IC  | 30 |
+| 09/05/2024  | finalized requirements and began research on tech stack | OC  | 75 |
