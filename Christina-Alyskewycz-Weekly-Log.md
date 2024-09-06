@@ -1,4 +1,4 @@
-Christina Alyskewycz
+Week 1 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 8/27/24  | brainstorming  | OC  | 105  |
@@ -6,6 +6,13 @@ Christina Alyskewycz
 | 8/30/24  | discussion of tech stacks  | IC  | 20  |
 | 8/30/24  | set up Git  | IC  | 15  |
 | 8/30/24  | idea refinement  | IC  | 15  |
+
+Week 2 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
 | 09/3/24  | uploaded Project Abstract + set up backlog + brainstormed project reqs | OC  | 60  |
+| 09/04/24  | project requirements and sound boarding with partner group  | IC  | 30  |
+| 09/05/24  | finalized reqs and researched tech stack  | OC  | 75 |
+| 09/06/24  | updated wiki worked to link code to git  | IC  | 30 |
 
 
