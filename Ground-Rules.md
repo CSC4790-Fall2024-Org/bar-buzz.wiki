@@ -1,0 +1,1 @@
+Weekly meetings Tuesday/Thursday 11:15-12:45
