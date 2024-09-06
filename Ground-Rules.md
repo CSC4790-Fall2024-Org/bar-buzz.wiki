@@ -1,1 +1,5 @@
-Weekly meetings Tuesday/Thursday 11:15-12:45
+Weekly meetings Tuesday/Thursday 11:15-12:45 (in person) 
+
+Answer messages ASAP (ideally within 2 hours) 
+
+Weekend meetings as necessary
