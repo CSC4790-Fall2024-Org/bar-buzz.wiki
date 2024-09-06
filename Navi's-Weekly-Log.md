@@ -1,4 +1,5 @@
 Welcome to the barr-buzz wiki!
+/n
 Week 1 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
