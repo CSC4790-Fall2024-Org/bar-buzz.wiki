@@ -10,7 +10,7 @@ Week 1 Log
 Week 2 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 09/3/24  | uploaded Project Abstract + set up backlog + brainstormed project reqs | OC  | 60  |
+| 09/03/24  | uploaded Project Abstract + set up backlog + brainstormed project reqs | OC  | 60  |
 | 09/04/24  | project requirements and sound boarding with partner group  | IC  | 30  |
 | 09/05/24  | finalized reqs and researched tech stack  | OC  | 75 |
 | 09/06/24  | updated wiki worked to link code to git  | IC  | 30 |
