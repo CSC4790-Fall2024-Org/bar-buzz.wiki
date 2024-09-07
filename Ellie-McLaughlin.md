@@ -13,3 +13,4 @@ Week 2 Log:
 | 09/04/2024  | project requirements / soundboarding with partner group | IC  | 30 |
 | 09/05/2024  | finalized requirements and began research on tech stack | OC  | 75 |
 | 09/06/2024  | started project files and committed/pushed to git | IC  | 25 |
+| 09/07/2024  | added third tab / made notes on the expo app for planning purposed | OC  | 50 |
