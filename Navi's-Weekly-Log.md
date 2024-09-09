@@ -16,7 +16,9 @@ Week 2 Log
 | 9/4/24   | Group collaboration and teamed up with buddies  | IC  | 30  |
 | 9/5/24   | Began development within ReactNative & ExpoGo. Attempt to push to Git  | OC  | 75  |
 | 9/6/24   | Successfully pushed to Git first iteration of Project  | IC  | 30  |
-| 9/9/24   | 
+| 9/9/24   | Trouble shoot issues with VSCode and Github. Resolved issues | OC | 45 |
+| 9/9/24   | Spoke to Prof. Maloney on ReactNative refresh and recc. for beginning development on Project | OC | 20 |
+
 
 
 
