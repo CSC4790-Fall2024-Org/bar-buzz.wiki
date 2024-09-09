@@ -15,6 +15,7 @@ Week 2 Log:
 | 09/06/2024  | started project files and committed/pushed to git | IC  | 25 |
 | 09/07/2024  | added third tab / made notes on the expo app for planning purposed | OC  | 50 |
 | 09/09/2024  | sprint planning for release 1 | IC  | 45 |
+| 09/09/2024  | office hours with Prof. Malone for refresher on ReactNative | OC  | 20 |
 
 Week 3 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
