@@ -14,5 +14,7 @@ Week 2 Log
 | 09/04/24  | project requirements and sound boarding with partner group  | IC  | 30  |
 | 09/05/24  | finalized reqs and researched tech stack  | OC  | 75 |
 | 09/06/24  | updated wiki worked to link code to git  | IC  | 30 |
+| 09/09/24  | set up react and worked on release 1 materials  | IC  | 50 |
+| 09/09/24  | met with professor malone for a react crash course  | OC  | 30 |
 
 
