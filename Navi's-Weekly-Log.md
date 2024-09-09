@@ -14,8 +14,9 @@ Week 2 Log
 | ------------- | ------------- |------------- | ------------- |
 | 9/3/24   | Created abstract and set up product backlog  | OC  | 60  |
 | 9/4/24   | Group collaboration and teamed up with buddies  | IC  | 30  |
-| 9/5/24   | Begin development within ReactNative & ExpoGo. Attempt to push to Git  | OC  | 75  |
-| 9/6/24   |   | IC  | 30  |
+| 9/5/24   | Began development within ReactNative & ExpoGo. Attempt to push to Git  | OC  | 75  |
+| 9/6/24   | Successfully pushed to Git first iteration of Project  | IC  | 30  |
+| 9/9/24   | 
 
 
 
