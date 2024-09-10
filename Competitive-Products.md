@@ -1,4 +1,6 @@
-Competing products researched and evaluated, and differentiating factor(s) identified for your application. Briefly documented on wiki.  1. Snapchat
+Competing products researched and evaluated, and differentiating factor(s) identified for your application. Briefly documented on wiki. 
+
+1. Snapchat
 - In our application, users must submit their own location to view others', whereas in Snapchat, you can see all 'friends' regardless of sharing your own location.
 2. iMessage
 - Our application removes the need to message friends individually by allowing users to see a list of event attendees in real time.
