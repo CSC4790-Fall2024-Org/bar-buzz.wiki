@@ -22,7 +22,7 @@ Week 2 Log
 Week 3 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/3/24   | Created Figma Project & worked on Release 1 Materials | OC  | 90  |
+| 9/10/24   | Created Figma Project & worked on Release 1 Materials | OC  | 90  |
 
 
 
