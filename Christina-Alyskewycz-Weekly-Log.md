@@ -17,4 +17,10 @@ Week 2 Log
 | 09/09/24  | set up react and worked on release 1 materials  | IC  | 50 |
 | 09/09/24  | met with professor malone for a react crash course  | OC  | 30 |
 
+Week 3 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 09/10/24  | worked on release two materials  | OC  | 90  |
+
+
 
