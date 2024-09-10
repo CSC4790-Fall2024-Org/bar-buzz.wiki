@@ -20,5 +20,5 @@ Week 2 Log:
 Week 3 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-
+| 09/10/2024  | work on release 1 materials | OC  | 90 |
 
