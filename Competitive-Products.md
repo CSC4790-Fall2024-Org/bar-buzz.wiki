@@ -1,11 +1,10 @@
-Competing products researched and evaluated, and differentiating factor(s) identified for your application. Briefly documented on wiki.  
-
-1. Snapchat “Snapmap”
-- In order to see others location, you must submit your own whereas snapchat allows you to see all 'friends' regardless. 
+Competing products researched and evaluated, and differentiating factor(s) identified for your application. Briefly documented on wiki.  1. Snapchat
+- In our application, users must submit their own location to view others', whereas in Snapchat, you can see all 'friends' regardless of sharing your own location.
 2. iMessage
-- Our application prevents the need to directly message your friends individually, you will be able to see a list of attendees. 
-3. Group me / Flare
-- Our application gives access to the whole school community whereas Group Me / Flare only allows you to chat with inner circles. Our app is directed only to social venues as opposed to events. 
-5. Find My (Apple) 
-
-6. Instagram polls 
+- Our application removes the need to message friends individually by allowing users to see a list of event attendees in real time.
+3. GroupMe / Flare
+- Our app gives access to the entire Villanova community, not just inner circles, and focuses specifically on social venues rather than general events.
+4. Find My (Apple)
+- Unlike Find My, where users must manually share their location with selected friends, our app automatically informs all those who share their location your status. 
+5. Instagram Polls
+- Our application provides a more dynamic way to view who is attending a social event, without needing users to respond to polls or questions.
