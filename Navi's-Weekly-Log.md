@@ -19,6 +19,11 @@ Week 2 Log
 | 9/9/24   | Trouble shoot issues with VSCode and Github. Resolved issues | OC | 45 |
 | 9/9/24   | Spoke to Prof. Maloney on ReactNative refresh and recc. for beginning development on Project | OC | 20 |
 
+Week 3 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/3/24   | Created Figma Project & worked on Release 1 Materials | OC  | 90  |
+
 
 
 
