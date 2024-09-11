@@ -1,1 +1,1 @@
-drink
+React Native, Expo Go, Figma, GitHub, Trello, Google Maps (or location API)
