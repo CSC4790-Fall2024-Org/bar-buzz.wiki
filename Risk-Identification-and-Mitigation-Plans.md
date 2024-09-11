@@ -1,0 +1,1 @@
+Development-wise, our risks include ensuring that email addresses are valid and confirming the active presence of users at their given social venues. In order to avoid issues, we plan to start simple and once we build our foundation, we plan to expand the project and our objectives. 
