@@ -21,6 +21,7 @@ Week 3 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 09/10/24  | worked on release two materials  | OC  | 90  |
+| 09/11/24  | worked on release two materials  | IC  | 50  |
 
 
 
