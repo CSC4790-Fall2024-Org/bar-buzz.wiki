@@ -48,7 +48,7 @@ Interviewee #3: Chloe Floyd (Age 21, Senior, Female)
 9. She does not see a problem doing so, however, she feels that the time can vary. 
 10. Laziness 
 
-Interviewee #4:  (Age 21, Senior, Female) 
+Interviewee #4:  Izzy McGinty(Age 21, Senior, Female) 
 1. Communicating / collaborating on ideas / brainstorming / securing / inviting outsiders
 2. Line / not knowing who’s there
 3. If it was any easy yes/no, I would do it 
