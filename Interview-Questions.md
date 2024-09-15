@@ -36,3 +36,14 @@ Interviewee #2: Christian Carroll (Age 21, Senior, Male)
 9. Would be comfortable. It’s also a variable so he doesn’t know how to accurate it would be for him b/c of external factors
 10. Its popularity → if it’s not a thing that people are doing, then he wont be incentivized to use it. Also, if it’s too much of a hassle (questions, location sharing, etc), he won’t use it.
 
+Interviewee #3: Chloe Floyd (Age 21, Senior, Female) 
+1. Ask a circle of friends what they are doing and text other friends to see their plans. Check snapchat maps 
+2. You do not always know where to go, it is too crowded, you go somewhere and realize none of your friends are there 
+3. She is never on her phone, so she would not respond
+4. She is comfortable. 
+5. The features that are most appealing are geolocation to see where friends are. 
+6. She believes it is fair. 
+7. She feels comfortable, however plans last minute can change regarding timing. 
+8. She feels a general time frame would be more beneficial. 
+9. She does not see a problem doing so, however, she feels that the time can vary. 
+10. Laziness 
