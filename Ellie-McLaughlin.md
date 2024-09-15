@@ -24,5 +24,5 @@ Week 3 Log:
 | 09/11/2024  | work on release 1 materials / refined key objectives / began Figma work | IC  | 50 |
 | 09/12/2024  | worked on Figma prototype | OC  | 60 |
 | 09/13/2024  | worked on Figma prototype | OC  | 15 |
-
+| 09/15/2024  | polished release 1 wiki items / Figma prototype | OC  | 45 |
 
