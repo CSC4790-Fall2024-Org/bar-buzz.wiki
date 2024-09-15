@@ -48,6 +48,15 @@ Interviewee #3: Chloe Floyd (Age 21, Senior, Female)
 9. She does not see a problem doing so, however, she feels that the time can vary. 
 10. Laziness 
 
-Interviewee #3: Chloe Floyd (Age 21, Senior, Female) 
+Interviewee #4:  (Age 21, Senior, Female) 
+1. Communicating / collaborating on ideas / brainstorming / securing / inviting outsiders
+2. Line / not knowing who’s there
+3. If it was any easy yes/no, I would do it 
+4. Would like to control / block people from seeing mine / perhaps friends feature / would use if you were a number but not a name 
+5. Geolocation
+6. Thumbs up from participant 
+7. She feels comfortable
+8. General time frame
+9. Sure but would not want to be held to it 
+10. If too complicated / if too many steps to declare where I am / if its inaccurate 
 
-Interviewee #3: Chloe Floyd (Age 21, Senior, Female) 
