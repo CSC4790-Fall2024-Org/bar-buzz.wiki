@@ -47,3 +47,7 @@ Interviewee #3: Chloe Floyd (Age 21, Senior, Female)
 8. She feels a general time frame would be more beneficial. 
 9. She does not see a problem doing so, however, she feels that the time can vary. 
 10. Laziness 
+
+Interviewee #3: Chloe Floyd (Age 21, Senior, Female) 
+
+Interviewee #3: Chloe Floyd (Age 21, Senior, Female) 
