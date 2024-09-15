@@ -22,6 +22,8 @@ Week 3 Log
 | ------------- | ------------- |------------- | ------------- |
 | 09/10/24  | worked on release two materials  | OC  | 90  |
 | 09/11/24  | worked on release two materials  | IC  | 50  |
+| 09/14/24  | worked on figma | OC  | 60  |
+| 09/15/24  | worked on release two materials + figma | OC  | 120  |
 
 
 
