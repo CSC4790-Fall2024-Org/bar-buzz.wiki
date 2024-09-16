@@ -25,6 +25,8 @@ Week 3 Log
 | 9/10/24   | Created Figma Project & worked on Release Materials | OC  | 90  |
 | 9/11/24   | Worked on Prototype and Release Materials | IC  | 30  |
 | 9/15/24   | Worked on Figma Prototype and prepared for Release presentation | OC  | 120  |
+| 9/16/24   | Presented Release 1 to class and drafted week's schedule for development | IC  | 30  |
+
 
 
 
