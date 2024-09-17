@@ -26,3 +26,8 @@ Week 3 Log:
 | 09/13/2024  | worked on Figma prototype | OC  | 15 |
 | 09/15/2024  | polished release 1 wiki items / Figma prototype / presentation practice | OC  | 65 |
 
+Week 4 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 09/17/2024  | began coding list of bars / discussed future plans | OC  | 90 |
+
