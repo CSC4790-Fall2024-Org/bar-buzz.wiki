@@ -25,5 +25,12 @@ Week 3 Log
 | 09/14/24  | worked on figma | OC  | 60  |
 | 09/15/24  | worked on release two materials + figma | OC  | 120  |
 
+Week 3 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 09/17/24  | began coding | OC  | 105  |
+| 09/18/24  | began coding | IC  | 40  |
+
+
 
 
