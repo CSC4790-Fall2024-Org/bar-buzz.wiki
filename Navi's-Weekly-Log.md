@@ -26,6 +26,8 @@ Week 3 Log
 | 9/11/24   | Worked on Prototype and Release Materials | IC  | 30  |
 | 9/15/24   | Worked on Figma Prototype and prepared for Release presentation | OC  | 120  |
 | 9/16/24   | Presented Release 1 to class and drafted week's schedule for development | IC  | 30  |
+| 9/17/24   | Continued development. Began working on the sign-up page | OC  | 105  |
+| 9/18/24   | Continued development and initiated Release 2 planning | IC  | 40  |
 
 
 
