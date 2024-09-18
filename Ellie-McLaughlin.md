@@ -30,4 +30,4 @@ Week 4 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 09/17/2024  | began coding list of bars / discussed future plans | OC  | 90 |
-
+| 09/18/2024  | worked on code | OC  | 10 |
