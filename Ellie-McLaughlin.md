@@ -32,3 +32,4 @@ Week 4 Log:
 | 09/17/2024  | began coding list of bars / discussed future plans | OC  | 90 |
 | 09/18/2024  | worked on code | OC  | 10 |
 | 09/18/2024  | tab bar icons complete and worked on bar page | IC  | 40 |
+| 09/19/2024  | worked on bar page | OC  | 75 |
