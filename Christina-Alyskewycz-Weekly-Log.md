@@ -30,7 +30,8 @@ Week 3 Log
 | ------------- | ------------- |------------- | ------------- |
 | 09/17/24  | began coding | OC  | 105  |
 | 09/18/24  | began coding | IC  | 40  |
-
+| 09/18/24  | worked on map page | OC  | 90  |
+| 09/19/24  | worked on statistics page| OC  | 105  |
 
 
 
