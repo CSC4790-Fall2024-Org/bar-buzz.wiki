@@ -28,6 +28,7 @@ Week 3 Log
 | 9/16/24   | Presented Release 1 to class and drafted week's schedule for development | IC  | 30  |
 | 9/17/24   | Continued development. Began working on the sign-up page | OC  | 105  |
 | 9/18/24   | Continued development and initiated Release 2 planning | IC  | 40  |
+| 9/19/24   | Continued development and troubleshooted database problems --> will be going to Apple | OC  | 105  |
 
 
 
