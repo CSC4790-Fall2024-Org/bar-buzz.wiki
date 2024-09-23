@@ -37,5 +37,5 @@ Week 4 Log:
 Week 5 Log:  
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 09/23/2024  | flatlist navigation on bar page (individual) | OC  | 40 |
+| 09/23/2024  | flat list navigation on bar page (individual) | OC  | 100 |
 | 09/23/2024  | sprint planning (team) | IC  | 50 |
