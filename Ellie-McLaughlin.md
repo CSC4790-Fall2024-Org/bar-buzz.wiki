@@ -33,3 +33,8 @@ Week 4 Log:
 | 09/18/2024  | worked on code | OC  | 10 |
 | 09/18/2024  | tab bar icons complete and worked on bar page | IC  | 40 |
 | 09/19/2024  | worked on bar page | OC  | 105 |
+
+Week 5 Log:  
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 09/23/2024  | flatlist navigation on bar page | OC  | 30 |
