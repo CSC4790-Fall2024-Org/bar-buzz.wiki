@@ -25,18 +25,18 @@ Week 3 Log
 | 09/14/24  | worked on figma | OC  | 60  |
 | 09/15/24  | worked on release two materials + figma | OC  | 120  |
 
-Week 3 Log
+Week 4 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 09/17/24  | began coding | OC  | 105  |
 | 09/18/24  | began coding | IC  | 40  |
 | 09/18/24  | worked on map page | OC  | 90  |
 | 09/19/24  | worked on statistics page| OC  | 105  |
+| 09/23/24  | worked on statistics page + troubleshoot| IC  | 50  |
 
-Week 4 Log
+Week 5 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 09/23/24  | worked on statistics page + troubleshoot| IC  | 50  |
 | 09/24/24  | worked on sign up page + statistics page | OC  | 105  |
 
 
