@@ -33,5 +33,11 @@ Week 3 Log
 | 09/18/24  | worked on map page | OC  | 90  |
 | 09/19/24  | worked on statistics page| OC  | 105  |
 
+Week 4 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 09/23/24  | worked on statistics page + troubleshoot| IC  | 50  |
+| 09/24/24  | worked on sign up page + statistics page | OC  | 105  |
+
 
 
