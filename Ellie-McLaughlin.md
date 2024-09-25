@@ -41,3 +41,4 @@ Week 5 Log:
 | 09/23/2024  | sprint planning (team) | IC  | 50 |
 | 09/24/2024  | team meeting - worked on bar page navigation | OC  | 90 |
 | 09/24/2024  | worked on navigation bar, added details page (individual) | OC  | 40 |
+| 09/25/2024  | navgation bar / css style | IC  | 45 |
