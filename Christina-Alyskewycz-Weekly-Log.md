@@ -38,6 +38,8 @@ Week 5 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 09/24/24  | worked on sign up page + statistics page | OC  | 105  |
+| 09/25/24  | worked on statistics page | IC  | 50  |
+
 
 
 
