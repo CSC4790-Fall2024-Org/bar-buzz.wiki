@@ -39,7 +39,8 @@ Week 5 Log
 | ------------- | ------------- |------------- | ------------- |
 | 09/24/24  | worked on sign up page + statistics page | OC  | 105  |
 | 09/25/24  | worked on statistics page | IC  | 50  |
-| 09/25/24  | worked on map page | OC  | 60  |
+| 09/25/24  | worked on map page w/ ellie | OC  | 60  |
+| 09/27/24  | troubleshooting| IC  | 45  |
 
 
 
