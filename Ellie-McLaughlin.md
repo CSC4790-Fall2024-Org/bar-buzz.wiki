@@ -43,3 +43,4 @@ Week 5 Log:
 | 09/24/2024  | worked on navigation bar, added details page (individual) | OC  | 40 |
 | 09/25/2024  | navgation bar / css style | IC  | 45 |
 | 09/25/2024  | map API (Christina/Ellie) | OC  | 60 |
+| 09/27/2024  | troubleshooting --> no results | IC  | 50 |
