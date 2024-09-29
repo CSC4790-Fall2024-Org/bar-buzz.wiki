@@ -28,9 +28,13 @@ Week 3 Log
 | 9/16/24   | Presented Release 1 to class and drafted week's schedule for development | IC  | 30  |
 | 9/17/24   | Continued development. Began working on the sign-up page | OC  | 105  |
 | 9/18/24   | Continued development and initiated Release 2 planning | IC  | 40  |
-| 9/19/24   | Continued development and troubleshooted database problems --> will be going to Apple | OC  | 105  |
+| 9/19/24   | Continued development and troubleshooted database problems --> will be going to Apple | OC  | 105 |
+| 9/23/24   | Corrected database issues and began troubleshooting connection issues --> spoke to Prof. | IC  | 50 |
 
-
-
-
-
+Week 4 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/24/24   | Corrected DB connection and began editing the Sign-up page  | OC  | 250 |
+| 9/25/24   | New issue came about--begin troubleshooting. Spoke to Prof. | IC  | 50 |
+| 9/25/24   | Continued troubleshooting outside of class | OC  | 60 |
+| 9/26/24   | Continued troubleshooting. Will speak to Prof. next week | OC  | 35 |
