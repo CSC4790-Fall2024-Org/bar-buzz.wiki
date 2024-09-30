@@ -44,3 +44,8 @@ Week 5 Log:
 | 09/25/2024  | navgation bar / css style | IC  | 45 |
 | 09/25/2024  | map API (Christina/Ellie) | OC  | 60 |
 | 09/27/2024  | troubleshooting --> no results | IC  | 50 |
+
+Week 6 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 09/30/2024  | troubleshooting for Navi / map configuration | IC  | 45 |
