@@ -49,3 +49,4 @@ Week 6 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 09/30/2024  | troubleshooting for Navi / map configuration | IC  | 45 |
+| 10/01/2024  | list of bars on map / attempted to get status update on pins, unsuccessful | OC  | 60 |
