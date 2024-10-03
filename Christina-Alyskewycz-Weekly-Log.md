@@ -41,12 +41,13 @@ Week 5 Log
 | 09/25/24  | worked on statistics page | IC  | 50  |
 | 09/25/24  | worked on map page w/ ellie | OC  | 60  |
 | 09/27/24  | troubleshooting| IC  | 45  |
-| 09/30/24  | troubleshooting| IC  | 45  |
+| 09/30/24  | pins on map| IC  | 45  |
 
 Week 6 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/01/24  |  | OC  | 105  |
+| 10/02/24  | worked on currently here/planning to attend pop up window | IC  | 50  |
+| 10/02/24  | worked on currently here/planning to attend pop up window | OC  | 90  |
 
 
 
