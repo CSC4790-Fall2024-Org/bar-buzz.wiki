@@ -48,6 +48,8 @@ Week 6 Log
 | ------------- | ------------- |------------- | ------------- |
 | 10/02/24  | worked on currently here/planning to attend pop up window | IC  | 50  |
 | 10/02/24  | worked on currently here/planning to attend pop up window | OC  | 90  |
+| 10/03/24  | created marketecture, worked question modal format, worked on slides for presentation | OC  | 105  |
+
 
 
 
