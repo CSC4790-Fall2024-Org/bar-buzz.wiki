@@ -50,3 +50,4 @@ Week 6 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/02/24   | Troubleshooting backend. Going to try new DB to resolve error | IC  | 45 |
+| 10/03/24   | Switched to Firebase. Replaced files that were previously MySQL. Continuing troubleshooting | OC | 120 |
