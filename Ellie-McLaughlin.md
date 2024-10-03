@@ -51,3 +51,4 @@ Week 6 Log:
 | 09/30/2024  | troubleshooting for Navi / map configuration | IC  | 45 |
 | 10/01/2024  | list of bars on map / attempted to get status update on pins, unsuccessful | OC  | 60 |
 | 10/02/2024  | worked with Christina on front-end pop up | IC  | 50 |
+| 10/03/2024  | team meeting - worked on bar page, added numbers, and fixes details / started presentation | OC  | 105 |
