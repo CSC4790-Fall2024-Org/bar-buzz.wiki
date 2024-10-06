@@ -51,3 +51,5 @@ Week 6 Log
 | ------------- | ------------- |------------- | ------------- |
 | 10/02/24   | Troubleshooting backend. Going to try new DB to resolve error | IC  | 45 |
 | 10/03/24   | Switched to Firebase. Replaced files that were previously MySQL. Continuing troubleshooting | OC | 120 |
+| 10/04/24   | Trouble-shooted backend with Prof. Worked on Release 2 presentation | IC | 50 |
+| 10/06/24   | Worked on Release 2 materials | OC | 45 |
