@@ -8,4 +8,5 @@ What went well?
 What can we improve?
 - We feel as if we were happy with our performance for this release
 - We feel we could all do some research on the back-end 
+- setting goals for next release 
 
