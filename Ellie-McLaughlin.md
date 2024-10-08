@@ -53,3 +53,9 @@ Week 6 Log:
 | 10/02/2024  | worked with Christina on front-end pop up | IC  | 50 |
 | 10/03/2024  | team meeting - worked on bar page, added numbers, and fixes details / started presentation | OC  | 105 |
 | 10/04/2024  | presentation finalization with Christina | IC  | 50 |
+
+Week 7 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/07/2024  | release 3 planning | IC  | 5 |
+| 10/08/2024  | peer/self evaluation / release planning | OC  | 35 |
