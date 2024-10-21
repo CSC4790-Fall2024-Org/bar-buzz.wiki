@@ -53,3 +53,14 @@ Week 6 Log
 | 10/03/24   | Switched to Firebase. Replaced files that were previously MySQL. Continuing troubleshooting | OC | 120 |
 | 10/04/24   | Trouble-shooted backend with Prof. Worked on Release 2 presentation | IC | 50 |
 | 10/06/24   | Worked on Release 2 materials | OC | 45 |
+
+Week 7 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/07/24   | Release 2 Retrospective | IC  | 50 |
+
+Week 9 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24   | Sprint planned, continued working on DB. Resolved connection| IC  | 45 |
+| 10/21/24   | Worked with Christina on Logo. Resolved Log issues on DB | OC  | 60 |
