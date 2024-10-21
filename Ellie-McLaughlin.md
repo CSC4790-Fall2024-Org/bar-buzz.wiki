@@ -63,4 +63,4 @@ Week 7 Log:
 Week 9 Log: 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/21/2024  | sprint planning | IC  | 5 |
+| 10/21/2024  | sprint planning | IC  | 35 |
