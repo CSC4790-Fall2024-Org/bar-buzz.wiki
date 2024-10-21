@@ -59,3 +59,8 @@ Week 7 Log:
 | ------------- | ------------- |------------- | ------------- |
 | 10/07/2024  | release 3 planning | IC  | 5 |
 | 10/08/2024  | peer/self evaluation / release planning | OC  | 35 |
+
+Week 9 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/2024  | sprint planning | IC  | 5 |
