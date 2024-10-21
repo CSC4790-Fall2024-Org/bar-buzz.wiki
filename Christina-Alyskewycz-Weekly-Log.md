@@ -52,10 +52,17 @@ Week 6 Log
 | 10/04/24  | worked on release 2 materials | IC  | 50  |
 | 10/06/24  | polished release 2 | OC | 30  |
 
-Week 6 Log
+Week 7 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/07/24  | release 2 retrospective| IC  | 50  |
+
+Week 9 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | sprint planning / logo splash page | IC  | 45  |
+
+
 
 
 
