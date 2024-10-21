@@ -61,7 +61,7 @@ Week 9 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24  | sprint planning / logo splash page | IC  | 45  |
-
+| 10/21/24  | logo design | OC  | 60  |
 
 
 
