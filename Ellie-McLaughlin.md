@@ -64,3 +64,4 @@ Week 9 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/2024  | sprint planning / logo page when entering app | IC  | 40 |
+| 10/22/2024  | team meeting - formatting and front/backend connection | OC  | 60 |
