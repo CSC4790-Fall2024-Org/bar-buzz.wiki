@@ -64,3 +64,4 @@ Week 9 Log
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24   | Sprint planned, continued working on DB. Resolved connection| IC  | 45 |
 | 10/21/24   | Worked with Christina on Logo. Resolved Log issues on DB | OC  | 60 |
+| 10/22/24   | Worked with Christina and Ellie on connecting buttons to backend | OC  | 60 |
