@@ -66,3 +66,4 @@ Week 9 Log:
 | 10/21/2024  | sprint planning / logo page when entering app | IC  | 40 |
 | 10/22/2024  | team meeting - formatting and front/backend connection | OC  | 60 |
 | 10/23/2024  | worked on new logo / attempted to lock bars until user gives location | IC  | 50 |
+| 10/24/2024  | implemented logo / alternative sign-in page for returning users | OC  | 70 |
