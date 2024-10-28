@@ -68,3 +68,8 @@ Week 9 Log:
 | 10/23/2024  | worked on new logo / attempted to lock bars until user gives location | IC  | 50 |
 | 10/24/2024  | implemented logo / alternative sign-in page for returning users | OC  | 70 |
 | 10/25/2024  | worked on adding collection to back | IC  | 40 |
+
+Week 10 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/2024  | sprint planning / buddy share / added separate files people at bars | IC  | 50 |
