@@ -65,6 +65,13 @@ Week 9 Log
 | 10/22/24  | backend + block page for when user is not selecting a circle ab status | OC  | 105  |
 | 10/22/24  | settings page | OC  | 30  |
 | 10/23/24  | settings page + scrollable sign up | IC  | 50  |
+| 10/24/24  | backend connecting | OC  | 60  |
+| 10/25/24  | backend connecting | IC  | 50  |
+
+Week 10 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | backend connecting | IC  | 50 |
 
 
 
