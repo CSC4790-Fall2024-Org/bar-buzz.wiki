@@ -73,3 +73,4 @@ Week 10 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/28/2024  | sprint planning / buddy share / added separate files people at bars | IC  | 50 |
+| 10/29/2024  | collaborating and figured out initial backend connection issue | OC  | 90 |
