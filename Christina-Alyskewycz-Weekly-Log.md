@@ -72,6 +72,7 @@ Week 10 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/28/24  | backend connecting | IC  | 50 |
+| 10/28/24  | backend radio circle connecting | OC  | 90 |
 
 
 
