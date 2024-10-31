@@ -75,5 +75,5 @@ Week 10 Log
 | 10/28/24   | Worked with team to resolve backend connection with our buttons | IC  | 45 |
 | 10/29/24   | Worked with team to resolve backend connection resolve issues and moved onto new plans| OC  | 70 |
 | 10/30/24   | Worked with team to resolve backend connection with the buttons | OC  | 40 |
-| 10/31/24   | Continued working with team to resolve backend connection with the buttons | OC | 90 |
+| 10/31/24   | Continued working with team to resolve backend connection with the buttons | OC | 75 |
 
