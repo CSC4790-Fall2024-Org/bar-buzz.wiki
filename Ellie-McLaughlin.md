@@ -75,3 +75,4 @@ Week 10 Log:
 | 10/28/2024  | sprint planning / buddy share / added separate files people at bars | IC  | 50 |
 | 10/29/2024  | collaborating and figured out initial backend connection issue | OC  | 90 |
 | 10/30/2024  | failed attempt at backend, shifting focus for collection tracking | IC  | 40 |
+| 10/31/2024  | worked on back end --> unsuccessful | OC  | 75 |
