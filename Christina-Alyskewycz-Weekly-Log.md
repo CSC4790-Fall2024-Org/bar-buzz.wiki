@@ -74,6 +74,8 @@ Week 10 Log
 | 10/28/24  | backend connecting | IC  | 50 |
 | 10/29/24  | backend radio circle connecting | OC  | 90 |
 | 10/31/24  | backend connect attempt | OC  | 75 |
+| 10/31/24  | backend connect attempt | OC  | 75 |
+
 
 
 
