@@ -83,3 +83,4 @@ Week 11 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/04/2024  | another attempt of names pulled from backend | OC  | 40 |
+| 11/04/2024  | poster planning / sprint planning / buddy showcase | IC  | 40 |
