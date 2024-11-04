@@ -78,3 +78,8 @@ Week 10 Log:
 | 10/31/2024  | worked on back end --> unsuccessful | OC  | 75 |
 | 11/01/2024  | added field to DB and corrected radio circle issue | IC  | 50 |
 | 11/02/2024  | attempted to get the backend data connected to the explore page | OC  | 80 |
+
+Week 11 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/04/2024  | another attempt of names pulled from backend | OC  | 40 |
