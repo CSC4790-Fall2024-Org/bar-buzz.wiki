@@ -76,6 +76,11 @@ Week 10 Log
 | 10/31/24  | backend connect attempt | OC  | 75 |
 | 11/1/24  | backend connect attempt to radio circles (successful)| IC  | 50 |
 | 11/2/24  | attempt to connect backend to stats page | OC  | 80 |
+| 11/3/24  | attempt to connect backend to stats page | OC  | 60 |
+
+Week 11 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
 
 
 
