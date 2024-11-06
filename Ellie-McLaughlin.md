@@ -84,3 +84,4 @@ Week 11 Log:
 | ------------- | ------------- |------------- | ------------- |
 | 11/04/2024  | another attempt of names pulled from backend | OC  | 40 |
 | 11/04/2024  | poster planning / sprint planning / buddy showcase | IC  | 40 |
+| 11/06/2024  | backend work, successful authentication | IC  | 50 |
