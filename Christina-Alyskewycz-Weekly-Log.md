@@ -82,7 +82,8 @@ Week 11 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/5/24  | attempt to connect backend to stats page | OC  | 60 |
-| 11/5/24  | stats page data success | OC  | 105 |
+| 11/6/24  | attempt to connect backend to stats page |  IC  | 50 |
+| 11/7/24  | stats page data success | OC  | 105 |
 
 
 
