@@ -84,6 +84,7 @@ Week 11 Log
 | 11/5/24  | attempt to connect backend to stats page | OC  | 60 |
 | 11/6/24  | attempt to connect backend to stats page |  IC  | 50 |
 | 11/7/24  | stats page data success | OC  | 105 |
+| 11/7/24  | details page styling | OC  | 45 |
 
 
 
