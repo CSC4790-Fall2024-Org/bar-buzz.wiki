@@ -79,3 +79,9 @@ Week 10 Log
 | 11/1/24   | Worked with team in attempt to resolve backend connection with buttons  | IC | 40 |
 | 11/2/24   | Worked with team in attempt to resolve backend connection with buttons. Did not get any further unfortunately | IC | 80 |
 
+Week 11 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/5/24   | Worked with team to resolve backend connection with our buttons | OC  | 60 |
+| 11/6/24   | Worked with team to resolve backend connection with our buttons | IC  | 50 |
+| 11/7/24   | W/ Team: Were able to successfully connect buttons to the backend and fetch correctly! | OC  | 120 |
