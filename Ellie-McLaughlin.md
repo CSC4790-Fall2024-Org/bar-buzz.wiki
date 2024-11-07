@@ -86,3 +86,4 @@ Week 11 Log:
 | 11/04/2024  | poster planning / sprint planning / buddy showcase | IC  | 40 |
 | 11/06/2024  | backend work, successful authentication | IC  | 50 |
 | 11/06/2024  | backend work, unsuccessful sign in working | OC  | 85 |
+| 11/07/2024  | team meeting - successful backend connection, updating detail pages | OC  | 105 |
