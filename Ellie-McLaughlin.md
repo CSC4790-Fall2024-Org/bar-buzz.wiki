@@ -93,4 +93,5 @@ Week 11 Log:
 Week 12 Log: 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 11/04/2024  | another attempt of names pulled from backend | OC  | 40 |
+| 11/11/2024  | cleaning backend data | OC  | 20 |
+| 11/11/2024  |  | IC  | 20 |
