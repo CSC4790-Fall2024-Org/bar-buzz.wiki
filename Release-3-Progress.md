@@ -2,7 +2,7 @@
 ![IMG_8608](https://github.com/user-attachments/assets/2a6be8fa-d1d6-4987-a1d8-04c029c4f620)
 
 2. Personal Stats page successfully tracks live updates to user's inputs
-![IMG_8608](https://github.com/user-attachments/assets/88f2fe84-da7f-4ddc-b89d-b0b8b5a5f16f)
+![IMG_8605](https://github.com/user-attachments/assets/3b64da1a-8c64-4dd0-94db-5599eb963606)
 
 
 3. Live updates to the Explore page once the user submits where they are going. Explore page tracks audience numbers.
