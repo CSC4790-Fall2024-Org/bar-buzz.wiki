@@ -6,7 +6,6 @@
 
 
 3. Live updates to the Explore page once the user submits where they are going. Explore page tracks audience numbers.
-![IMG_8606](https://github.com/user-attachments/assets/6a1580cc-3c8b-44c7-90c0-36324eccc18c)
-
-
-4. 
+![IMG_8606](https://github.com/user-attachments/assets/6a1580cc-3c8b-4
+![IMG_8607](https://github.com/user-attachments/assets/90ab2beb-1fcb-4f64-bbc0-5739d238d6c1)
+4c7-90c0-36324eccc18c)
