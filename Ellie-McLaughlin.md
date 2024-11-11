@@ -94,4 +94,4 @@ Week 12 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/11/2024  | cleaning backend data | OC  | 20 |
-| 11/11/2024  |  | IC  | 20 |
+| 11/11/2024  | sprint planning on google docs / began working on profile photo | IC  | 50 |
