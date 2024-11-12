@@ -94,3 +94,4 @@ Week 12 Log
 | 11/11/24   | Added a Release 3 Progress Bar, sprint planned on Google Doc w/ team | IC  | 50 |
 | 11/11/24   | Briefly worked on Release 3 presentation | OC  | 20 |
 | 11/12/24   | Pivoted from OTP to Email Verification (Success!). Worked with team | OC  | 120 |
+| 11/12/24   | Altered changes to sign up modal (made questions required/reordered) | OC  | 30 |
