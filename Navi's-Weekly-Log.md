@@ -87,3 +87,10 @@ Week 11 Log
 | 11/5/24   | Worked with team to resolve backend connection with our buttons | OC  | 60 |
 | 11/6/24   | Worked with team to resolve backend connection with our buttons | IC  | 50 |
 | 11/7/24   | W/ Team: Were able to successfully connect buttons to the backend and fetch correctly! | OC  | 120 |
+
+Week 12 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24   | Added a Release 3 Progress Bar, sprint planned on Google Doc w/ team | IC  | 50 |
+| 11/11/24   | Briefly worked on Release 3 presentation | OC  | 20 |
+| 11/12/24   | Pivoted from OTP to Email Verification (Success!). Worked with team | OC  | 120 |
