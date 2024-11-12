@@ -1,0 +1,1 @@
+Full working path and shallow trench identified. 
