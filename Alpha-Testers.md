@@ -1,5 +1,3 @@
-| Tester | feedback |
-| ------------- | ------------- |
-| 1 | feedback |
-| 2 | feedback |
-| 3 | feedback |
+| Tester name | Time Spent | Feedback | How we will address | 
+| ------------- | ------------- |------------- |------------- |
+| 1 | mins | feedback | next steps | 
