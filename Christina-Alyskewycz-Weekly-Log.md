@@ -86,6 +86,11 @@ Week 11 Log
 | 11/7/24  | stats page data success | OC  | 105 |
 | 11/7/24  | details page styling | OC  | 45 |
 
+Week 12 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | attempt to make pop up page to block users from seeing names who didn't share their location | IC  | 50 |
+| 11/12/24  | working on pop up page to block users from seeing names who didn't share their location | OC  | 120 |
 
 
 
