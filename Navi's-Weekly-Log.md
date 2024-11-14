@@ -95,3 +95,6 @@ Week 12 Log
 | 11/11/24   | Briefly worked on Release 3 presentation | OC  | 20 |
 | 11/12/24   | Pivoted from OTP to Email Verification (Success!). Worked with team | OC  | 120 |
 | 11/12/24   | Altered changes to sign up modal (made questions required/reordered) | OC  | 30 |
+| 11/14/24   | Helped Ellie with debugging issues. Helped Christina with pop-up modal issues (both resolved). | OC  | 180 |
+| 11/14/24   | Personal Project: trying out SMTP instead of Firestore Email Verification | OC  | 120 |
+
