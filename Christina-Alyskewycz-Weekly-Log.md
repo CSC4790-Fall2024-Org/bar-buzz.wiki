@@ -91,6 +91,9 @@ Week 12 Log
 | ------------- | ------------- |------------- | ------------- |
 | 11/11/24  | attempt to make pop up page to block users from seeing names who didn't share their location | IC  | 50 |
 | 11/12/24  | working on pop up page to block users from seeing names who didn't share their location | OC  | 120 |
+| 11/12/24  | trouble shooted expo issues | OC  | 30 |
+| 11/12/24  | trouble shooted expo issues | IC  | 60 |
+| 11/12/24  | synced with navi and ellie | OC  | 20 |
 
 
 
