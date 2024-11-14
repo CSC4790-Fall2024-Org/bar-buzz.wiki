@@ -7,4 +7,5 @@ are sufficient.
 | ------------- | ------------- |------------- | 
 | 11/14/24  | confirming a pop up will prevent user from seeing list of names at a bar if they have not "buzzed in" | P  | 
 | 11/14/24  | trying to check if a Villanova email will receive an OTP  | P  | 
+| 11/14/24  | test if sign up requires all questions | P  | 
 
