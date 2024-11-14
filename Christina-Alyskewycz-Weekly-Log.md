@@ -95,6 +95,7 @@ Week 12 Log
 | 11/12/24  | trouble shooted expo issues | IC  | 60 |
 | 11/12/24  | synced with navi and ellie | OC  | 20 |
 | 11/13/24  | redid project abstract, poster draft + finally completed pop up | OC  | 180 |
+| 11/13/24  | poster work | OC  | 30 | 
 
 
 
