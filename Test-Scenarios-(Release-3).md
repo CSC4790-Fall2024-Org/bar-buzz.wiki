@@ -5,9 +5,6 @@ present this info. Automated unit tests may be used in lieu of manual tests, but
 are sufficient.
 | Date | Test Description| Pass or Fail? | 
 | ------------- | ------------- |------------- | 
-| 11/14/24  | confirming a pop up will prevent user from seeing list of names at a bar if they have not "buzzed in" | OC  | 
+| 11/14/24  | confirming a pop up will prevent user from seeing list of names at a bar if they have not "buzzed in" | P  | 
 | 11/14/24  | trying to check if a Villanova email will receive an OTP  | P  | 
-| 8/29/24  | brainstorming  | OC  | 
-| 8/30/24  | discussion of tech stacks  | IC  | 
-| 8/30/24  | set up Git  | IC  | 
-| 8/30/24  | idea refinement  | IC  | 
+
