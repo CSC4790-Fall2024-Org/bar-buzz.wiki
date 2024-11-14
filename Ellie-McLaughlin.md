@@ -96,3 +96,5 @@ Week 12 Log:
 | 11/11/2024  | cleaning backend data | OC  | 20 |
 | 11/11/2024  | sprint planning on google docs / began working on profile photo | IC  | 50 |
 | 11/12/2024  | team meeting, coding | OC  | 80 |
+| 11/13/2024  | troubleshooting updated edits | IC  | 50 |
+| 11/13/2024  | team sync - error resolved | OC  | 20 |
