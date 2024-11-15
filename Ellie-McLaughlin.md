@@ -98,5 +98,5 @@ Week 12 Log:
 | 11/12/2024  | team meeting, coding | OC  | 80 |
 | 11/13/2024  | troubleshooting updated edits | IC  | 50 |
 | 11/13/2024  | team sync - error resolved | OC  | 20 |
-| 11/14/2024  | troubleshot personal computer issues | OC  | 100 |
+| 11/14/2024  | troubleshot personal computer issues / poster | OC  | 100 |
 | 11/15/2024  | alpha testers | OC  | 10 |
