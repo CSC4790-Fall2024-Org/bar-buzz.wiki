@@ -2,3 +2,5 @@
 | ------------- | ------------- |------------- |------------- |
 | Katie Genthner | 5 minutes | OTP took too long, verification email was confusing, and sign-up page was glitchy | Looking into OTP bugs / making sign-up page easier to interact with | 
 | Blair Hollyday | 5 minutes | indication on what to do when first entering the app, log in / sign up page confusing, would want more details on the profile page | front-end experience on index.tsx | 
+| Steve Koertje | 5 minutes | Didn't think it was confusing. Said the design can be more modern later on. Says one of the things that appeal to younger people is the aesthetics. Says functionality is easy. Wants more locations eventually. Thinks there could be benefits from "friending" people | Will update this on the frontend, index.tsx | 
+| Rowan Fossella | 7 minutes | Thought clicking "Buzz In" was not super clear --> the button to choose to Buzz In. Liked that she could see everyone's names | Will update this on the frontend, index.tsx page | 
