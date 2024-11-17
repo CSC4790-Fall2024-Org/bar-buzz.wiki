@@ -97,9 +97,5 @@ Week 12 Log
 | 11/12/24   | Altered changes to sign up modal (made questions required/reordered) | OC  | 30 |
 | 11/14/24   | Helped Ellie with debugging issues. Helped Christina with pop-up modal issues (both resolved). | OC  | 180 |
 | 11/14/24   | Personal Project: trying out SMTP instead of Firestore Email Verification | OC  | 120 |
-
-Week 13 Log
-| Date | Task Description | IC / OC | Time Spent (min)|
-| ------------- | ------------- |------------- | ------------- |
 | 11/17/24   | W Team: Worked on Release 3 presentation. Worked on Poster. Worked on correcting logical errors for email verification | OC  | 120 |
 
