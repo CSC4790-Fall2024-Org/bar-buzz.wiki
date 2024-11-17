@@ -5,6 +5,7 @@ present this info. Automated unit tests may be used in lieu of manual tests, but
 are sufficient.
 | Date | Test Description| Pass or Fail? | 
 | ------------- | ------------- |------------- | 
+| 10/25/24  | created a location on database tested by recording location and watching it reflect on firestore | P  | 
 | 10/27/24  | back end pulling  | F  | 
 | 10/28/24  | back end radio circle pulling | F  | 
 | 11/7/24  | back end radio circle | P  | 
@@ -17,5 +18,6 @@ are sufficient.
 | 11/14/24  | test that log out successfully logs out user | F  | 
 | 11/14/24  | test that stats page correctly pulls from backend | P  | 
 | 11/14/24  | test that details + explore page correctly pulls from backend | P  | 
+| 11/17/24  | testing log out feature | F | 
 
 
