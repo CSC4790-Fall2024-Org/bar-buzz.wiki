@@ -101,3 +101,4 @@ Week 12 Log:
 | 11/14/2024  | troubleshot personal computer issues / poster | OC  | 100 |
 | 11/15/2024  | alpha testers | OC  | 10 |
 | 11/17/2024  | release 3 presentation / successful log out button! | OC  | 120 |
+| 11/17/2024  | alpha testers, submission refining | OC  | 30 |
