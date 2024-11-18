@@ -102,3 +102,9 @@ Week 12 Log:
 | 11/15/2024  | alpha testers | OC  | 10 |
 | 11/17/2024  | release 3 presentation / successful log out button! | OC  | 120 |
 | 11/17/2024  | alpha testers, submission refining | OC  | 30 |
+
+Week 13 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/18/2024  | refine release 3 presentation / practice | OC  | 20 |
+| 11/18/2024  | release 3 presentation / feedback | IC  | 10 |
