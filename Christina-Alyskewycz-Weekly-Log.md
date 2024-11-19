@@ -98,6 +98,11 @@ Week 12 Log
 | 11/13/24  | poster work | OC  | 30 | 
 | 11/17/24  | release 3 refinement | OC  | 120 | 
 
+Week 13 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/19/24  | notification work | OC  | 90 | 
+
 
 
 
