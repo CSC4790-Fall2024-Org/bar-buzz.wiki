@@ -102,6 +102,8 @@ Week 13 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/19/24  | notification work | OC  | 90 | 
+| 11/20/24  | release 3 retrospective | OC  | 30 | 
+| 11/21/24  | new settings page + reformatted buzz in screen | OC  | 60 | 
 
 
 
