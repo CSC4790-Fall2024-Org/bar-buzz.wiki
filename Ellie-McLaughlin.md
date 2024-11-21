@@ -110,3 +110,5 @@ Week 13 Log:
 | 11/18/2024  | release 3 presentation / feedback | IC  | 10 |
 | 11/19/2024  | reset password feature / began development of icons instead of profile photos | OC  | 90 |
 | 11/20/2024  | retrospective and sprint planning / logistics for time stamps | IC  | 25 |
+| 11/20/2024  | profile icons | OC  | 45 |
+| 11/20/2024  | clean up UX/UI / storing profile icons to the database | OC  | 60 |
