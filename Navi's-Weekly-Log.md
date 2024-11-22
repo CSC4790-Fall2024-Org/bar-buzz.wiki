@@ -99,3 +99,14 @@ Week 12 Log
 | 11/14/24   | Personal Project: trying out SMTP instead of Firestore Email Verification | OC  | 120 |
 | 11/17/24   | W Team: Worked on Release 3 presentation. Worked on Poster. Worked on correcting logical errors for email verification | OC  | 120 |
 
+Week 13 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/18/24   | Refine release 3 presentation / practice | OC  | 20 |
+| 11/18/24   | Release 3 presentation / feedback | IC  | 10 |
+| 11/19/24   | Added First Name, Last Name onto Sign up modal. Helped Christina with notifications issues | OC | 120 |
+| 11/19/24   | Retrospective and sprint planning / logistics for time stamps | IC | 25 |
+| 11/20/24   | Working on resetting List Data for every new day--not working | OC | 45 |
+| 11/21/24   | Working on resetting List Data for every new day--not working | OC | 60 |
+| 11/22/24   | Working on resetting List Data for every new day--not working | OC | 180 |
+
