@@ -113,3 +113,7 @@ Week 13 Log:
 | 11/20/2024  | profile icons | OC  | 45 |
 | 11/21/2024  | clean up UX/UI / storing profile icons to the database | OC  | 60 |
 | 11/22/2024  | worked on UX of sign on / sign in pages | IC  | 50 |
+
+Week 14: | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/25/2024  | started the final presentation slide deck | OC  | 30 |
