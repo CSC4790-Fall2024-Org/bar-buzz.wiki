@@ -118,4 +118,4 @@ Week 14 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/25/2024  | started the final presentation slide deck | OC  | 30 |
-| 11/25/2024  | bug fixes: sign out sheet | OC  | 30 |
+| 11/25/2024  | bug fixes: sign out sheet, text above keyboard on sign in/ sign up | OC  | 45 |
