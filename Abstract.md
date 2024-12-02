@@ -3,12 +3,7 @@ Want to know where your friends are heading tonight? Skip the endless texts and 
 
        After logging in, the user enters the “Home” page which shows a map highlighting four local bars, where they can log current or planned visits by clicking on pins. The "Bars" tab shows bar details, including attendee numbers and visitor lists. The "Personal Statistics" page tracks users' most frequent visits, while the "Settings" page allows users to log out.
 
-
-
-
-
-
-
+Previous Abstracts: 
 Reports the location of the social scene the user plans to go to or where the user is currently. A time feature will allow users to add the length of time they plan on attending the event. Friends can see where everyone is going, eliminating having to text all your friends, and showing the volume of attendees. The user must log in with their Villanova email to confirm they are a student at the university and are above the age of 21.
 
 Revised for release 1: 
