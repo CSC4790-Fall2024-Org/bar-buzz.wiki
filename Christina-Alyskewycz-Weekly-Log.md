@@ -107,6 +107,13 @@ Week 13 Log
 | 11/22/24  | you buzzed in at _ modal | IC  | 50 | 
 | 11/22/24  | you buzzed in at _ modal | OC  | 40 | 
 
+Week 15 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 12/1/24  | poster + slides refinement | OC  | 90 | 
+| 12/2/24  | poster + slides refinement | IC  | 90 | 
+
+
 
 
 
