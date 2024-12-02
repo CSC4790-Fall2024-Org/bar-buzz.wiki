@@ -119,3 +119,11 @@ Week 14 Log:
 | ------------- | ------------- |------------- | ------------- |
 | 11/25/2024  | started the final presentation slide deck | OC  | 30 |
 | 11/26/2024  | bug fixes: sign out sheet, text above keyboard on sign in/ sign up | OC  | 45 |
+| 12/01/2024  | team meeting on finalizing slides / dividing tasks | OC  | 60 |
+
+Week 15 Log: 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 12/01/2024  | review final deliverables / final presentation prep | IC  | 50 |
+
+
