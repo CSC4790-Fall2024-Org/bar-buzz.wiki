@@ -124,6 +124,7 @@ Week 14 Log:
 Week 15 Log: 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 12/01/2024  | review final deliverables / final presentation prep | IC  | 50 |
+| 12/02/2024  | review final deliverables / final presentation prep | IC  | 50 |
+| 12/03/2024  | debugging / presentation script / added mock data | 0C  | 80 |
 
 
