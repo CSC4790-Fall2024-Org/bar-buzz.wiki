@@ -126,5 +126,5 @@ Week 15 Log:
 | ------------- | ------------- |------------- | ------------- |
 | 12/02/2024  | review final deliverables / final presentation prep | IC  | 50 |
 | 12/03/2024  | debugging / presentation script / added mock data | 0C  | 80 |
-
-
+| 12/03/2024  | pactice and finalize presentation | 0C  | 40 |
+| 12/04/2024  | presentation practice | IC  | 10 |
