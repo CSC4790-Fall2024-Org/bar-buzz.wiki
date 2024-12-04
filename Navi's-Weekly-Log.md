@@ -119,5 +119,5 @@ Week 14 Log
 Week 15 Log
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 12/03/24   | Went over script. Removed resetting List Data for presentation (out of scope). Fixed up small bugs/issues. Added mock data | OC  | 60 |
-
+| 12/03/24   | Went over script. Removed resetting List Data for presentation (out of scope). Fixed up small bugs/issues. Added mock data | OC  | 120 |
+| 12/04/24   | Rehearsal| IC  | 50 |
