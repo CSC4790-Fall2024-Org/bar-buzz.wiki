@@ -113,6 +113,7 @@ Week 15 Log
 | 12/1/24  | poster + slides refinement | OC  | 90 | 
 | 12/2/24  | poster + slides refinement | IC  | 90 | 
 | 12/3/24  | final code refinement and lightening talk review | OC  | 120 | 
+| 12/4/24  | rehearsal | IC  | 50 | 
 
 
 
