@@ -108,5 +108,16 @@ Week 13 Log
 | 11/19/24   | Retrospective and sprint planning / logistics for time stamps | IC | 25 |
 | 11/20/24   | Working on resetting List Data for every new day--not working | OC | 45 |
 | 11/21/24   | Working on resetting List Data for every new day--not working | OC | 60 |
-| 11/22/24   | Working on resetting List Data for every new day--not working | OC | 180 |
+| 11/22/24   | Working on resetting List Data for every new day--partially working | OC | 180 |
+
+Week 14 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/24/24   | Cont. working on resetting List Data--partially working| OC  | 60 |
+| 12/01/24   | Was away for Thanksgiving. Communicated w/ team to discuss errors | OC  | 20 |
+
+Week 15 Log
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 12/03/24   | Went over script. Removed resetting List Data for presentation (out of scope). Fixed up small bugs/issues. Added mock data | OC  | 60 |
 
