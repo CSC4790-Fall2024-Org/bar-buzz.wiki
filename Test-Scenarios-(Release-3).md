@@ -3,7 +3,7 @@ with indications of which ones are passing/failing. Organize the pass/fail resul
 were run. Strive to execute the tests at least once per sprint. Use a table on your Wiki to
 present this info. Automated unit tests may be used in lieu of manual tests, but manual ones
 are sufficient.
-| Test Description | Sprint 7 | | Sprint 8 | | Sprint 9 | 
+| Test Description | Sprint 7 |  Sprint 8 | | Sprint 9 | 
 | ------------- | ------------- |------------- |------------- | 
 | created a location on database tested by recording location and watching it reflect on firestore | P  | | |
 | back end pulling  | F  | | | |
