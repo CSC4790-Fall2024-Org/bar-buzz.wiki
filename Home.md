@@ -131,6 +131,7 @@ useEffect(() => {
 ```
 
 **6.4 User Interface**
+
 <img src="https://github.com/user-attachments/assets/bcf2fad2-96d1-41fe-bc33-f7e58402dfac" alt="IMG_0640" width="250"/>
 
 <img src="https://github.com/user-attachments/assets/c3406660-ab98-45d7-9524-3586e8f97754" alt="IMG_8760" width="250"/>
