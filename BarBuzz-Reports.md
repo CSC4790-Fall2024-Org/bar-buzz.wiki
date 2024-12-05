@@ -9,7 +9,7 @@
 
 1.4 [Project Management](https://github.com/orgs/CSC4790-Fall2024-Org/projects/6)
 
-1.5 Final Demo Video - need this!
+1.5 [Final Demo](https://villanova-my.sharepoint.com/:v:/r/personal/nsingh11_villanova_edu/Documents/barbuzz.mov?csf=1&web=1&e=OcSRrm&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ### 2. Requirements
 **2.1 Key User Stories**
@@ -27,6 +27,7 @@
 | As a concerned parent of a college student, I want to make sure my child is not using this app to drink underage | Completed |
 
 **2.2 Requirements Analysis Artifact**
+
 [Interview Questions from Release 1](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Interview-Questions)
 
 ### 3. Scope Adjustments
