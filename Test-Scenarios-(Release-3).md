@@ -7,11 +7,9 @@ are sufficient.
 
 | Test Scenario                                                                                  | Sprint 7 | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 |
 |------------------------------------------------------------------------------------------------|----------|----------|----------|-----------|-----------|
-| Created a location on database tested by recording location and watching it reflect on Firestore | P        | F        | F        | P         |           |
-| Back-end pulling                                                                               | P        | F        | F        | P         |           |
-| Back-end radio circle pulling                                                                 | P        | F        | F        | P         |           |
-| Back-end radio circle                                                                         | P        | F        | F        | P         |           |
-| Pulling data for personal stats page                                                          | P        | F        | F        | P         |           |
+| Created a location on database tested by recording location and watching it reflect on Firestore | P        | P        | P       | P         |    P       |
+| Back-end pulling radio circle                                                                            | F       | F        | P        | P         |      P     |
+| Pulling data for personal stats page                                                          | P        | not implemented       | not implemented        | P         |    P       |
 | Began working on OTP verification                                                             | P        | F        | F        | P         |           |
 | Pivoted from OTP verification to email link verification                                      | P        |          |          |           |           |
 | Confirming a pop-up will prevent users from seeing a list of names at a bar if they have not "buzzed in" | P        | F        | F        | P         |           |
