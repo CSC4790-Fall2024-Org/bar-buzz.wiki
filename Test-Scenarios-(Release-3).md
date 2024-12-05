@@ -5,7 +5,7 @@ present this info. Automated unit tests may be used in lieu of manual tests, but
 are sufficient.
 | Test Description | Sprint 7 |  Sprint 8 | | Sprint 9 | 
 | ------------- | ------------- |------------- |------------- | 
-| created a location on database tested by recording location and watching it reflect on firestore | P  | | |
+| created a location on database tested by recording location and watching it reflect on firestore | P  || |
 | back end pulling  | F  | | | |
 | back end radio circle pulling | F  | | | |
 | back end radio circle | P  | | | |
@@ -18,6 +18,6 @@ are sufficient.
 | test that log out successfully logs out user | F  | | | |
 | test that stats page correctly pulls from backend | P  | | | |
 | test that details + explore page correctly pulls from backend | P  | | | |
-| testing log out feature | F | 
+| testing log out feature | F | | | | 
 
 
