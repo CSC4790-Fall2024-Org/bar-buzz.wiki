@@ -131,9 +131,10 @@ useEffect(() => {
 ```
 
 **6.4 User Interface**
-![IMG_0640](https://github.com/user-attachments/assets/bcf2fad2-96d1-41fe-bc33-f7e58402dfac)
+<img src="https://github.com/user-attachments/assets/bcf2fad2-96d1-41fe-bc33-f7e58402dfac" alt="IMG_0640" width="300"/>
 
-![IMG_8760](https://github.com/user-attachments/assets/c3406660-ab98-45d7-9524-3586e8f97754)
+<img src="https://github.com/user-attachments/assets/c3406660-ab98-45d7-9524-3586e8f97754" alt="IMG_8760" width="300"/>
+
 
 ### 7. Testing
 **7.1 Test Scenarios**
