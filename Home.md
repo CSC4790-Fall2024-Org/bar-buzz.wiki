@@ -60,6 +60,7 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 One of the biggest challenges we faced was connecting our frontend to the Firestore database. Since it was our first time working with it, we encountered several errors. Initially, we struggled with the connection setup, but after consulting online resources and discussing the issues with Professor Obermyer, we were able to resolve them. We successfully linked the database by creating two collections: one to track users' "buzz-ins" and another to store user information. Another challenge was integrating email verification to ensure users were signing up with valid emails. We initially didn't realize that Firestore’s "Authentication" feature was required, but once we set it up correctly, we were able to verify users. Ultimately, most of our issues were related to the database setup that we were able to eventually resolve. 
 
 **6.3 Code Samples**
+
 Source from index.js, connecting user submissions to the database 
 ```// Route to handle "Buzzed" submission with user UID from Index.js
 app.post('/buzzed', async (req, res) => {
