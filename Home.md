@@ -58,7 +58,36 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 **6.2 Implementation Challenges**
 
 **6.3 Code Samples**
+```// Route to handle "Buzzed" submission with user UID from Index.js
+app.post('/buzzed', async (req, res) => {
+  console.log('Received buzzed request:', req.body);
+  const { currentlyHere, planningToAttend, timestamp, userId, location } = req.body;
 
+
+  if (!userId) {
+    console.error("User ID is missing.");
+    return res.status(400).json({ error: 'User ID is required.' });
+  }
+
+
+  try {
+    const attendanceRef = db.collection('tracking').doc();
+    await attendanceRef.set({
+      userId,
+      currentlyHere,
+      planningToAttend,
+      timestamp: admin.firestore.FieldValue.serverTimestamp(),
+      location // Now location is defined as part of req.body
+    });
+
+
+    return res.status(200).json({ message: 'Attendance recorded successfully!' });
+  } catch (error) {
+    console.error('Error recording attendance:', error);
+    return res.status(500).json({ error: 'An error occurred while recording attendance.' });
+  }
+});
+```
 **6.4 User Interface**
 ![IMG_0640](https://github.com/user-attachments/assets/bcf2fad2-96d1-41fe-bc33-f7e58402dfac)
 
