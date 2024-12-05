@@ -51,6 +51,7 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 
 ### 6. Implementation
 **6.1 Development Environment**
+
 [Tech Stack](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Tech-Stack)
 [Repository](https://github.com/CSC4790-Fall2024-Org/bar-buzz)
 
@@ -60,6 +61,7 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 
 **6.4 User Interface**
 ![IMG_0640](https://github.com/user-attachments/assets/bcf2fad2-96d1-41fe-bc33-f7e58402dfac)
+
 ![IMG_8760](https://github.com/user-attachments/assets/c3406660-ab98-45d7-9524-3586e8f97754)
 
 ### 7. Testing
