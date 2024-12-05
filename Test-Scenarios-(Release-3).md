@@ -13,8 +13,7 @@ are sufficient.
 | email verification                                      | not implemented        |      not implemented    |    P      |      P     |      P    |
 | Confirming a pop-up will prevent users from seeing a list of names at a bar if they have not "buzzed in" | not implemented        | F        | P        | P         |      P     |
 | Test if sign-up requires all questions                                                       | F        | F        | F        | P         |    P       |
-| Test that log out successfully logs out user                                                 | P        | F        | F        | F         |     F     |
-| Test that details + explore page correctly pulls from backend                                | F        | F       | F       | P         |      F     | 
+| Test that details + explore page correctly pulls from backend                                | F        | F       | F       | P         |      P     | 
 | Testing log out feature                                                                       | not implemented        | not implemented        | not implemented        | not implemented|     F      |
 
 
