@@ -128,3 +128,4 @@ Week 15 Log:
 | 12/03/2024  | debugging / presentation script / added mock data | 0C  | 80 |
 | 12/03/2024  | pactice and finalize presentation | 0C  | 40 |
 | 12/04/2024  | presentation practice | IC  | 10 |
+| 12/05/2024  | final report and presentation practice | OC  | 90 |
