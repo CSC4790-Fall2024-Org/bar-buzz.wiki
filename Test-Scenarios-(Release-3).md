@@ -5,7 +5,7 @@ present this info. Automated unit tests may be used in lieu of manual tests, but
 are sufficient.
 
 
-| Test Description | Sprint 7 |  Sprint 8 | | Sprint 9 | Sprint 10 |  Sprint 11 | 
+| Test Description | Sprint 7 |  Sprint 8 | Sprint 9 | Sprint 10 |  Sprint 11 | 
 | ------------- | ------------- |------------- |------------- | 
 | created a location on database tested by recording location and watching it reflect on firestore | P  || |
 | back end pulling  | F  | | | |
