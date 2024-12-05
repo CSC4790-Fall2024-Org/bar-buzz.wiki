@@ -14,7 +14,7 @@
 1.5 Final Demo Video - need this!
 
 ### Requirements
-| Date | Task Description | 
+| User Story | Status | 
 | ------------- | ------------- |
 | As a Villanova student using BarBuzz, I would like only Villanova students to have access, so that my privacy is protected | Completed; Shallow Trench  | 
 | As a developer of BarBuzz, I would like members to receive an OTP once they use their Villanova email to sign-up, in order to protect the privacy and safety of our app's members | Completed |
