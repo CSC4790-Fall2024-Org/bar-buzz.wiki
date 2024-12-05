@@ -1,9 +1,8 @@
-## Welcome to the barr-buzz wiki!
+## BarBuzz Reports!
 
 1.0 Final Artifact links<br />
 
 1.1 [Final Abstract with Project Title and Team Member Names](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Abstract)<br />
-
 
 1.2 Final Poster – Link to it in final-presentation-2024
 
