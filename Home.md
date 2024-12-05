@@ -57,7 +57,10 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 
 **6.2 Implementation Challenges**
 
+One of the biggest challenges we faced was connecting our frontend to the Firestore database. Since it was our first time working with it, we encountered several errors. Initially, we struggled with the connection setup, but after consulting online resources and discussing the issues with Professor Obermyer, we were able to resolve them. We successfully linked the database by creating two collections: one to track users' "buzz-ins" and another to store user information. Another challenge was integrating email verification to ensure users were signing up with valid emails. We initially didn't realize that Firestore’s "Authentication" feature was required, but once we set it up correctly, we were able to verify users. Ultimately, most of our issues were related to the database setup that we were able to eventually resolve. 
+
 **6.3 Code Samples**
+Source from index.js, connecting user submissions to the database 
 ```// Route to handle "Buzzed" submission with user UID from Index.js
 app.post('/buzzed', async (req, res) => {
   console.log('Received buzzed request:', req.body);
@@ -88,6 +91,43 @@ app.post('/buzzed', async (req, res) => {
   }
 });
 ```
+
+Source from index.tsx, email verification 
+```
+useEffect(() => {
+  const enforceEmailVerification = async () => {
+    const auth = getAuth();
+    const user = auth.currentUser;
+
+
+    if (user) {
+      await user.reload(); // Reload user state to get latest information
+      console.log("Enforcing email verification:", user.emailVerified);
+
+
+      if (!user.emailVerified) {
+        console.log("User email is not verified. Signing out...");
+        Alert.alert(
+          "Email Not Verified",
+          "Please verify your email to access the app. Check your inbox and spam folder."
+        );
+        await signOut(auth); // Sign out unverified user
+        setModalVisible(true); // Show modal for unverified users
+      } else {
+        console.log("User email is verified.");
+        setModalVisible(false); // Hide modal for verified users
+      }
+    } else {
+      console.log("No user is signed in. Showing sign-up modal.");
+      setModalVisible(true); // Show modal if no user is signed in
+    }
+  };
+
+
+  enforceEmailVerification();
+}, []);  
+```
+
 **6.4 User Interface**
 ![IMG_0640](https://github.com/user-attachments/assets/bcf2fad2-96d1-41fe-bc33-f7e58402dfac)
 
