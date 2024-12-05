@@ -14,7 +14,7 @@ are sufficient.
 | Confirming a pop-up will prevent users from seeing a list of names at a bar if they have not "buzzed in" | not implemented        | F        | P        | P         |      P     |
 | Test if sign-up requires all questions                                                       | F        | F        | F        | P         |    P       |
 | Test that log out successfully logs out user                                                 | P        | F        | F        | F         |     F     |
-| Test that details + explore page correctly pulls from backend                                | F        | not implemented       | not implemented        | F         |      P     | 
+| Test that details + explore page correctly pulls from backend                                | F        | not implemented       | not implemented        | F         |      F     | 
 | Testing log out feature                                                                       | P        | F        | F        | P         |           |
 
 
