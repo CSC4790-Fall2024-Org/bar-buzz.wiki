@@ -11,9 +11,8 @@ are sufficient.
 | Back-end pulling radio circle                                                                            | F       | F        | P        | P         |      P     |
 | Pulling data for personal stats page                                                          | not implemented        | not implemented       | not implemented        | P         |    P       |
 | email verification                                      | not implemented        |      not implemented    |    P      |      P     |      P    |
-| Confirming a pop-up will prevent users from seeing a list of names at a bar if they have not "buzzed in" | P        | F        | F        | P         |           |
-| Trying to check if a Villanova email will receive an OTP                                      | P        | F        | F        | P         |           |
-| Test if sign-up requires all questions                                                       | P        | F        | F        | P         |           |
+| Confirming a pop-up will prevent users from seeing a list of names at a bar if they have not "buzzed in" | not implemented        | F        | P        | P         |      P     |
+| Test if sign-up requires all questions                                                       | P        | F        | F        | P         |    P       |
 | Test that log out successfully logs out user                                                 | P        | F        | F        | P         |           |
 | Test that stats page correctly pulls from backend                                            | P        | F        | F        | P         |           |
 | Test that details + explore page correctly pulls from backend                                | P        | F        | F        | P         |           |
