@@ -27,6 +27,7 @@
 | As a concerned parent of a college student, I want to make sure my child is not using this app to drink underage | Completed |
 
 **2.2 Requirements Analysis Artifact**
+[Interview Questions from Release 1](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Interview-Questions)
 
 ### 3. Scope Adjustments
 As the semester progressed, we narrowed the scope of BarBuzz to align with time and material requirements. We decided to postpone launching in the App Store, as the app felt incomplete and needed further development. Features like clearing, push notifications, and location tracking were removed from the final release due to their complexity and the limited time available. These adjustments allowed us to focus on refining the core functionality while planning for future improvements.
