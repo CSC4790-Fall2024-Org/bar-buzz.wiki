@@ -11,6 +11,7 @@
 
 1.5 [Final Demo](https://villanova-my.sharepoint.com/:v:/r/personal/nsingh11_villanova_edu/Documents/barbuzz.mov?csf=1&web=1&e=OcSRrm&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
+
 ### 2. Requirements
 **2.1 Key User Stories**
 | User Story | Status | 
@@ -30,11 +31,14 @@
 
 [Interview Questions from Release 1](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Interview-Questions)
 
+
 ### 3. Scope Adjustments
 As the semester progressed, we narrowed the scope of BarBuzz to align with time and material requirements. We decided to postpone launching in the App Store, as the app felt incomplete and needed further development. Features like clearing, push notifications, and location tracking were removed from the final release due to their complexity and the limited time available. These adjustments allowed us to focus on refining the core functionality while planning for future improvements.
 
+
 ### 4. Risks
 [Risk Identification & Mitigation Plans](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Risk-Identification-and-Mitigation-Plans)
+
 
 ### 5. Design
 **5.1 Design Narrative**
@@ -43,6 +47,7 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 **5.2 Design Diagrams**
 
 [Design Diagrams](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Design-Diagram)
+
 
 ### 6. Implementation
 **6.1 Development Environment**
@@ -69,8 +74,10 @@ The most recent design diagram shows the process flow of BarBuzz. Once the app i
 
 [Issues/Bugs](https://github.com/CSC4790-Fall2024-Org/bar-buzz/issues)
 
+
 ### 8. Future Plans for the Project
 We plan to continue working on BarBuzz as a hobby project, with the primary goal of eventually launching it in the App Store. To achieve this, we aim to complete key tasks such as implementing push notifications to track activity, adding daily data clearing, and exploring geolocation verification. We want to keep development exclusive to the original team to maintain our vision for the app. Once these features are finalized and the app is launched, we hope to expand access to other communities, allowing them to benefit from BarBuzz as well.
+
 
 ### 9. Project Retrospective
 **9.1 Reflection**
