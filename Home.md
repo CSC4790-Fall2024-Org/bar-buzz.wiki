@@ -2,6 +2,7 @@ Welcome to the barr-buzz wiki!
 
 Report Sections for Software Dev Projects<br />
 1. Final Artifact links<br />
+
 1.1 [Final Abstract with Project Title and Team Member Names](https://github.com/CSC4790-Fall2024-Org/bar-buzz/wiki/Abstract)<br />
 to final-presentation-2024
 1.2 Final Poster – Link to it in final-presentation-2024
