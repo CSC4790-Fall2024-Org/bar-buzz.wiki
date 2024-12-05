@@ -9,9 +9,9 @@ are sufficient.
 |------------------------------------------------------------------------------------------------|----------|----------|----------|-----------|-----------|
 | Created a location on database tested by recording location and watching it reflect on Firestore | P        | P        | P       | P         |    P       |
 | Back-end pulling radio circle                                                                            | F       | F        | P        | P         |      P     |
-| Pulling data for personal stats page                                                          | P        | not implemented       | not implemented        | P         |    P       |
-| Began working on OTP verification                                                             | P        | F        | F        | P         |           |
-| Pivoted from OTP verification to email link verification                                      | P        |          |          |           |           |
+| Pulling data for personal stats page                                                          | not implemented        | not implemented       | not implemented        | P         |    P       |
+| OTP verification                                                             | P        | F        | F        | P         |           |
+| email verification                                      | not implemented        |      not implemented    |    P      |      P     |      P    |
 | Confirming a pop-up will prevent users from seeing a list of names at a bar if they have not "buzzed in" | P        | F        | F        | P         |           |
 | Trying to check if a Villanova email will receive an OTP                                      | P        | F        | F        | P         |           |
 | Test if sign-up requires all questions                                                       | P        | F        | F        | P         |           |
