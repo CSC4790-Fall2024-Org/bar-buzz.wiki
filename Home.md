@@ -9,9 +9,7 @@
 
 1.4 [Project Management](https://github.com/orgs/CSC4790-Fall2024-Org/projects/6)
 
-1.5 [Lightning Talk Demo](https://villanova-my.sharepoint.com/:v:/r/personal/nsingh11_villanova_edu/Documents/barbuzz.mov?csf=1&web=1&e=OcSRrm&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) 
-
-[Final Demo](https://villanova-my.sharepoint.com/:v:/g/personal/nsingh11_villanova_edu/Ef1SeIK4zYpNs3nvkBureXMBQK42fb2zdZSqNNm4x1zTmw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Tvr3l6)
+1.5 [Lightning Talk Demo](https://villanova-my.sharepoint.com/:v:/r/personal/nsingh11_villanova_edu/Documents/barbuzz.mov?csf=1&web=1&e=OcSRrm&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) [Final Demo](https://villanova-my.sharepoint.com/:v:/g/personal/nsingh11_villanova_edu/Ef1SeIK4zYpNs3nvkBureXMBQK42fb2zdZSqNNm4x1zTmw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Tvr3l6)
 
 
 ### 2. Requirements
